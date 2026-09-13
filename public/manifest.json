@@ -1,0 +1,10 @@
+{
+  "name": "Denolion",
+  "short_name": "Denolion",
+  "description": "Daily Premium Sports Odds",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1c",
+  "theme_color": "#1ea97c",
+  "icons": []
+}
